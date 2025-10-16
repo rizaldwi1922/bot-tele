@@ -1,0 +1,20 @@
+{
+  "name": "bot-tele",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "axios": "^1.12.2",
+    "dotenv": "^17.2.3",
+    "fs-extra": "^11.3.2",
+    "node-telegram-bot-api": "^0.66.0",
+    "p-retry": "^6.2.1"
+  }
+}
